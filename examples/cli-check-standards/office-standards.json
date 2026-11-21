@@ -1,0 +1,4 @@
+{
+  "layers": { "noObjectsOn": ["0"], "allowed": ["0", "A-WALL", "A-DOOR", "A-FURN", "A-ANNO"] },
+  "objects": { "colorByLayer": true, "textHeights": [180, 250, 350] }
+}
