@@ -1,7 +1,7 @@
 # Cantilever stress
 
 app: partcraft
-version: 0.10
+version: 0.13
 status: ready
 license: Apache-2.0
 
@@ -15,7 +15,7 @@ Open PartCraft (in the browser at https://getcadcraft.com/use/partcraft, or in C
 
 ## What you should see
 
-The tip deflection converging on the beam-theory value as the elements get smaller, and the von Mises stress on the deformed bar (finest mesh). In 0.10 the console ends with:
+The tip deflection converging on the beam-theory value as the elements get smaller, and the von Mises stress on the deformed bar (finest mesh). In 0.13 the console ends with:
 
 ```
 h =     5 mm: tip deflection 0.19887 mm (beam theory 0.20000, -0.56 %)
@@ -27,4 +27,4 @@ largest von Mises stress 46.2 MPa (beam theory at the root surface 60.0 MPa)
 
 Beam theory gives 60 MPa at the root faces; the element stresses are averaged over each cube, so they read lower and climb as the cubes shrink.
 
-![The finished run in PartCraft 0.10](screenshot.png)
+![The finished run in PartCraft 0.13](screenshot.png)

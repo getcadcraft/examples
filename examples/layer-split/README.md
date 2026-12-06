@@ -1,7 +1,7 @@
 # Layer split
 
 app: cadcraft
-version: 0.10
+version: 0.13
 status: ready
 license: Apache-2.0
 
@@ -25,4 +25,4 @@ The new TYPE- layers in the Layers panel, every object in its layer's colour, an
 
 One Ctrl+Z puts everything back on its old layers. To choose the colours, change `*laysplit-colors*` at the top of the file (AutoCAD Color Index numbers).
 
-![LAYSPLIT in CadCraft 0.10](screenshot.png)
+![LAYSPLIT in CadCraft 0.13](screenshot.png)

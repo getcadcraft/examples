@@ -1,7 +1,7 @@
 # Number tags
 
 app: cadcraft
-version: 0.10
+version: 0.13
 status: ready
 license: Apache-2.0
 
@@ -21,4 +21,4 @@ To start again from 1, type `(setq *ntag-next* 1)` on the command line.
 
 A number in each circle, 2.5 drawing units high (change `40 . 2.5` in the file for another height).
 
-![NTAG in CadCraft 0.10](screenshot.png)
+![NTAG in CadCraft 0.13](screenshot.png)
