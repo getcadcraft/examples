@@ -2,7 +2,7 @@
 
 app: cadcraft
 version: 0.13
-status: ready
+status: draft
 license: Apache-2.0
 
 ## What it does

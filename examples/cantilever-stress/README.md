@@ -11,7 +11,13 @@ A steel bar 100 × 10 × 10 mm is held at one end and carries 100 N at the other
 
 ## Run it
 
-Open PartCraft (in the browser at https://getcadcraft.com/use/partcraft, or in CadCraft Studio), go to the Script workspace, open **example_cantilever** from the library (or paste example_cantilever.craft), and press F5.
+1. Open PartCraft in the browser at https://getcadcraft.com/use/partcraft (or in CadCraft Studio).
+2. On the ribbon, click the **Studies** tab, then **Script workspace**.
+3. In the Script panel, click the **Library** tab and click **example_cantilever**.
+4. Click **Open (read-only)**.
+5. Press F5 and wait for the console to print "Done in".
+
+(Or paste example_cantilever.craft into the editor instead of steps 3 and 4.)
 
 ## What you should see
 

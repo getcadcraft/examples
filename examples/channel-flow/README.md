@@ -11,7 +11,13 @@ Flow through a 60 × 24 cell channel past a round post, by the lattice Boltzmann
 
 ## Run it
 
-Open PartCraft (in the browser at https://getcadcraft.com/use/partcraft, or in CadCraft Studio), go to the Script workspace, open **example_channel** from the library (or paste example_channel.craft), and press F5.
+1. Open PartCraft in the browser at https://getcadcraft.com/use/partcraft (or in CadCraft Studio).
+2. On the ribbon, click the **Studies** tab, then **Script workspace**.
+3. In the Script panel, click the **Library** tab and click **example_channel**.
+4. Click **Open (read-only)**.
+5. Press F5 and wait for the console to print "Done in".
+
+(Or paste example_channel.craft into the editor instead of steps 3 and 4.)
 
 ## What you should see
 

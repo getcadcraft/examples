@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SCRIPT = /\.(craft|lsp|mjs|js|md)$/;
+const SCRIPT = /\.(craft|modelcraft|civilcraft|detailcraft|lsp|mjs|js|md|ifc|dxf|dwg|pdf|json|csv|xml|stl|step|stp)$/;   // a script, a recipe, or the sample file the steps open
 const ri = process.argv.indexOf('--release');
 const RELEASE = ri > 0 ? String(process.argv[ri + 1] || '') : '';
 if (ri > 0 && !/^\d+\.\d+$/.test(RELEASE)) { console.error('usage: check-examples.mjs [--release <x.y>]'); process.exit(2); }
@@ -24,7 +24,7 @@ for (const slug of fs.readdirSync(path.join(ROOT, 'examples')).sort()) {
   for (const key of ['app', 'version', 'status', 'license']) if (!new RegExp(`^${key}: .+`, 'm').test(text)) say(slug, `README needs a "${key}:" line`);
   for (const h of ['What it does', 'Run it', 'What you should see']) if (!text.includes('## ' + h)) say(slug, `README needs a "## ${h}" section`);
   const files = fs.readdirSync(dir).filter((f) => f !== 'README.md' && f !== 'screenshot.png');
-  if (!files.some((f) => SCRIPT.test(f))) say(slug, 'no script (.craft, .lsp, .mjs, .js or recipe.md)');
+  if (!files.some((f) => SCRIPT.test(f))) say(slug, 'no script, recipe or sample file to load');
   if (/^status: ready$/m.test(text) && !fs.existsSync(path.join(dir, 'screenshot.png'))) say(slug, 'status: ready needs screenshot.png');
   if (RELEASE && /^status: ready$/m.test(text)) {
     const v = (text.match(/^version: (\d+\.\d+)/m) || [])[1] || '';

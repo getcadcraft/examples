@@ -31,6 +31,21 @@ cadcraft plot kitchen.dxf out/kitchen.pdf --paper iso-a3 --scale 1:25 --color
 
 That writes an A3 PDF of the plan at 1:25.
 
+## Every app
+
+Each app's own repository carries a copy of its examples, so a clone of the app has them too. This repository is where they are kept and checked.
+
+| App | Examples | In its repository |
+|---|---|---|
+| CadCraft | [Box area](examples/box-area/), [Check drawings against office standards (command line)](examples/cli-check-standards/), [Convert and plot drawings (command line)](examples/cli-convert-and-plot/), [Layer split](examples/layer-split/), [Tidy a drawing with an AI assistant (MCP)](examples/mcp-tidy-a-drawing/), [QR label](examples/qr-label/), [Ring text](examples/ring-text/) | [cadcraft/EXAMPLES.md](https://github.com/getcadcraft/cadcraft/blob/main/EXAMPLES.md) |
+| BimCraft | [Fit check on a furnished loft](examples/bim-loft-fit-check/), [Clash check on a plant room](examples/bim-plant-room-clash/), [Room from typed lengths](examples/bim-room-from-lengths/) | [bimcraft/EXAMPLES.md](https://github.com/getcadcraft/bimcraft/blob/main/EXAMPLES.md) |
+| ModelCraft | [Box volume](examples/model-box-volume/), [Contours of a column every 30 mm](examples/model-contours/), [Stretch a column and keep its volume](examples/model-deform-stretch/) | [modelcraft/EXAMPLES.md](https://github.com/getcadcraft/modelcraft/blob/main/EXAMPLES.md) |
+| MarkupCraft | [Compare two revisions and cloud what changed](examples/markup-compare-revisions/), [Select markups with a lasso](examples/markup-lasso-select/), [Set a sheet's scale and measure a length](examples/markup-measure-a-length/) | [markupcraft/EXAMPLES.md](https://github.com/getcadcraft/markupcraft/blob/main/EXAMPLES.md) |
+| TakeoffCraft | [Count every symbol in a plan set](examples/takeoff-count-everything/), [Kitchen job: quantities and job total](examples/takeoff-kitchen-bid/), [Rename and recolor an item](examples/takeoff-rename-item/) | [takeoffcraft/EXAMPLES.md](https://github.com/getcadcraft/takeoffcraft/blob/main/EXAMPLES.md) |
+| CivilCraft | [An alignment from typed points](examples/civil-alignment-length/), [Compare contouring methods on the sample site](examples/civil-contouring-methods/), [Lower a detention basin and read the earthwork](examples/civil-detention-earthwork/) | [civilcraft/EXAMPLES.md](https://github.com/getcadcraft/civilcraft/blob/main/EXAMPLES.md) |
+| DetailCraft | [A beam's marks and cut length](examples/detail-beam-properties/), [Bill of materials of the sample frame](examples/detail-bill-of-materials/) | [detailcraft/EXAMPLES.md](https://github.com/getcadcraft/detailcraft/blob/main/EXAMPLES.md) |
+| PartCraft | [Cantilever stress](examples/cantilever-stress/), [Capacitor field](examples/capacitor-field/), [Channel flow](examples/channel-flow/) | [partcraft/EXAMPLES.md](https://github.com/getcadcraft/partcraft/blob/main/EXAMPLES.md) |
+
 ## The examples
 
 ### Simulation, inside a CAD scripting language
@@ -56,7 +71,6 @@ The apps contain no AI: your assistant brings its own, and you decide what it ma
 | Example | What it shows |
 |---|---|
 | [box-area](examples/box-area/) | BOXAREA: draw a rectangle with `(command …)` and print its area |
-| [number-tags](examples/number-tags/) | NTAG: numbered tags at picked points, numbering kept between runs |
 | [layer-split](examples/layer-split/) | LAYSPLIT: every object to a layer named after its type |
 | [qr-label](examples/qr-label/) | QRLABEL: a QR code for a link, as geometry, with the link written under it |
 | [ring-text](examples/ring-text/) | RINGTEXT: a round badge with your words set round it by TEXTPATH |
