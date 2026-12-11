@@ -2,7 +2,7 @@
 
 app: cadcraft (command line, @getcadcraft/mcp)
 version: 0.10 apps, @getcadcraft/mcp 0.9.1
-checked: 0.13
+checked: 0.14
 status: ready
 license: Apache-2.0
 
@@ -31,9 +31,12 @@ cadcraft plot kitchen.dxf out/kitchen.pdf --paper iso-a3 --scale 1:25 --color
 Wrote out/kitchen-2013.dwg (DWG 2013, 6.9 KB, 11 objects).
 kitchen-2013: DWG 2013 (AC1027)
 11 objects on 5 layers; units unitless, decimal lengths
-Wrote out/kitchen.pdf (1.2 KB): Model 420 × 297 mm at 1:25.
+Extents 0, 0 to 6000, 4000
+By type: poly 4, circle 4, line 1, arc 1, text 1
+Sheets: Layout1 (12 × 9 mm)
+Wrote out/kitchen.pdf (1.7 KB): Model 420 × 297 mm at 1:25.
 ```
 
-and an A3 PDF with the plan at 1:25, in the layers' colours (the picture below is that PDF).
+and an A3 PDF with the plan at 1:25, in the layers' colors (the picture below is that PDF).
 
 ![The plotted PDF](screenshot.png)

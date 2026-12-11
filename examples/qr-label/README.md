@@ -1,7 +1,7 @@
 # QR label
 
 app: cadcraft
-version: 0.13
+version: 0.14
 status: ready
 license: Apache-2.0
 
@@ -28,4 +28,4 @@ Code and label placed.
 
 The version and the number of rows depend on the text you type. Test a code with your phone before you rely on it, above all a small one that is burnt or printed small. One Ctrl+Z takes back the label, another the code.
 
-![QRLABEL in CadCraft 0.13](screenshot.png)
+![QRLABEL in CadCraft 0.14](screenshot.png)

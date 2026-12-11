@@ -1,7 +1,7 @@
 # Clash check on a plant room
 
 app: bimcraft
-version: 0.13
+version: 0.14
 status: ready
 license: Apache-2.0
 
@@ -29,4 +29,4 @@ Pipe 1-1/2" Chilled water × Exterior 2×6   1 7/8"   New
 
 The depth, 1 7/8 in (about 48 mm), is how far the pipe goes into the wall. The row has **Make an issue of it** and **Approve this clash** buttons, and the run is saved with the file so the next run is compared with it.
 
-![Clash check in BimCraft 0.13](screenshot.png)
+![Clash check in BimCraft 0.14](screenshot.png)

@@ -1,7 +1,7 @@
 # A beam's marks and cut length
 
 app: detailcraft
-version: 0.13
+version: 0.14
 status: ready
 license: Apache-2.0
 
@@ -28,4 +28,4 @@ Weight      218.6 kg (38.69 kg/m)
 
 The beam runs from 0 to 6000 mm along grid line A at Level 2 (the Start and End boxes). A W12x50 column is 310 mm deep, so each end loses 155 mm plus the 20 mm plate: 6000 - 2 x 175 = 5650 mm. All four beams share the mark b1 because they are the same piece of steel.
 
-![Beam b1 selected in DetailCraft 0.13](screenshot.png)
+![Beam b1 selected in DetailCraft 0.14](screenshot.png)

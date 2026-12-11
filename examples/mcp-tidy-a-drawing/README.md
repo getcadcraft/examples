@@ -2,7 +2,7 @@
 
 app: cadcraft (MCP server, @getcadcraft/mcp)
 version: 0.10 apps, @getcadcraft/mcp 0.9.1
-checked: 0.13
+checked: 0.14
 status: ready
 license: Apache-2.0
 
@@ -37,7 +37,7 @@ Three findings before, none after, and two new files next to the recipe: `plan-t
 ```
 > drawing_check …
   layers.noObjectsOn: 11 objects are on layer "0".
-  objects.colorByLayer: 4 object(s) have their own colour instead of ByLayer.
+  objects.colorByLayer: 4 object(s) have their own color instead of ByLayer.
   objects.textHeights: 1 text(s) use a height not in 180, 250, 350.
 > script_run {"doc":"d1","language":"lisp","script":"<1665 characters>"}
   TIDY: 11 object(s) moved off layer 0, colours set to ByLayer, text heights snapped.

@@ -1,7 +1,7 @@
 # Capacitor field
 
 app: partcraft
-version: 0.13
+version: 0.14
 status: ready
 license: Apache-2.0
 
@@ -28,4 +28,4 @@ C' = 4.801e-11 F/m: 1.356 × the ideal ε0 w/d = 3.542e-11 F/m (fringing); Palme
 charge on the + plate 4.801e-11 C/m (= C'·V 4.801e-11)
 ```
 
-![The finished run in PartCraft 0.13](screenshot.png)
+![The finished run in PartCraft 0.14](screenshot.png)

@@ -1,7 +1,7 @@
 # Cantilever stress
 
 app: partcraft
-version: 0.13
+version: 0.14
 status: ready
 license: Apache-2.0
 
@@ -33,4 +33,4 @@ largest von Mises stress 46.2 MPa (beam theory at the root surface 60.0 MPa)
 
 Beam theory gives 60 MPa at the root faces; the element stresses are averaged over each cube, so they read lower and climb as the cubes shrink.
 
-![The finished run in PartCraft 0.13](screenshot.png)
+![The finished run in PartCraft 0.14](screenshot.png)
