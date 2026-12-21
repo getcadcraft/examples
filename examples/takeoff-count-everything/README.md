@@ -1,7 +1,7 @@
 # Count every symbol in a plan set
 
 app: takeoffcraft
-version: 0.15
+version: 0.16
 status: ready
 license: Apache-2.0
 
@@ -34,4 +34,4 @@ Smoke detector       67 EA
 
 Open any plan sheet (here, sheet 2) to see a colored mark on every symbol that was counted.
 
-![Count everything results in TakeoffCraft 0.15](screenshot.png)
+![Count everything results in TakeoffCraft 0.16](screenshot.png)

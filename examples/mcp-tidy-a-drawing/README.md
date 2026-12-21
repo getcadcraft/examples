@@ -2,7 +2,7 @@
 
 app: cadcraft (MCP server, @getcadcraft/mcp)
 version: 0.10 apps, @getcadcraft/mcp 0.9.1
-checked: 0.15
+checked: 0.16
 status: ready
 license: Apache-2.0
 

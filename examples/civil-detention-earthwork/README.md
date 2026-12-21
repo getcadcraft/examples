@@ -1,7 +1,7 @@
 # Lower a detention basin and read the earthwork
 
 app: civilcraft
-version: 0.15
+version: 0.16
 status: ready
 license: Apache-2.0
 
@@ -41,4 +41,4 @@ Detention basin: cut 12,162.9 cu yd, fill 0.0 cu yd
 
 The road corridor's numbers do not move; only the basin's cut does.
 
-![Earthwork after the basin is lowered to 295 ft in CivilCraft 0.15](screenshot.png)
+![Earthwork after the basin is lowered to 295 ft in CivilCraft 0.16](screenshot.png)
