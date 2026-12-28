@@ -1,7 +1,7 @@
 # Room from typed lengths
 
 app: bimcraft
-version: 0.16
+version: 0.17
 status: ready
 license: Apache-2.0
 
@@ -29,4 +29,4 @@ Area: 18,376,561 mm²
 
 The walls are the default **Exterior 2×6** type, 184 mm (7 1/4 in) thick, drawn on their center lines, so the room measures between the inside faces: 4,816 mm by 3,816 mm, a little less than 5 m by 4 m (20 m²). The panel also notes that the room has no door yet, which is true: this example draws walls only.
 
-![Room from typed lengths in BimCraft 0.16](screenshot.png)
+![Room from typed lengths in BimCraft 0.17](screenshot.png)

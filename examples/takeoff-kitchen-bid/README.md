@@ -1,7 +1,7 @@
 # Kitchen job: quantities and job total
 
 app: takeoffcraft
-version: 0.16
+version: 0.17
 status: ready
 license: Apache-2.0
 
@@ -36,4 +36,4 @@ Job total                              $1,969.10  $1,498.90  $3,468.00
 
 The header of the table shows `Job total $3,468.00`.
 
-![Quantities and job total in TakeoffCraft 0.16](screenshot.png)
+![Quantities and job total in TakeoffCraft 0.17](screenshot.png)

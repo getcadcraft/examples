@@ -1,7 +1,7 @@
 # Layer split
 
 app: cadcraft
-version: 0.16
+version: 0.17
 status: ready
 license: Apache-2.0
 
@@ -12,7 +12,7 @@ A LISP routine that adds the command **LAYSPLIT**: it walks through every object
 ## Run it
 
 1. Open CadCraft (in the browser at https://getcadcraft.com/use/cadcraft, or in CadCraft Studio) and open a drawing, or draw a few lines, circles, rectangles and arcs.
-2. Type `APPLOAD`, press **Load…** and choose `layer-split.lsp`, then close the dialog.
+2. Type `APPLOAD`, press **Load a file…** and choose `layer-split.lsp`, then close the dialog.
 3. Type `LAYSPLIT`.
 
 ## What you should see
@@ -25,4 +25,4 @@ The new TYPE- layers in the Layers panel, every object in its layer's colour, an
 
 One Ctrl+Z puts everything back on its old layers. To choose the colours, change `*laysplit-colors*` at the top of the file (AutoCAD Color Index numbers).
 
-![LAYSPLIT in CadCraft 0.16](screenshot.png)
+![LAYSPLIT in CadCraft 0.17](screenshot.png)

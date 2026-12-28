@@ -1,7 +1,7 @@
 # Set a sheet's scale and measure a length
 
 app: markupcraft
-version: 0.16
+version: 0.17
 status: ready
 license: Apache-2.0
 
@@ -30,4 +30,4 @@ Length: 40'-0 3/16" (1/4" = 1'-0").
 
 Properties shows `Length 40'-0 3/16"`. Your value can differ by an inch or so, depending on exactly where you click. The sheet's own dimension reads `40'-0"`.
 
-![A measured length on a floor plan in MarkupCraft 0.16](screenshot.png)
+![A measured length on a floor plan in MarkupCraft 0.17](screenshot.png)

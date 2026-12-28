@@ -1,7 +1,7 @@
 # Box area
 
 app: cadcraft
-version: 0.16
+version: 0.17
 status: ready
 license: Apache-2.0
 
@@ -12,7 +12,7 @@ A LISP routine that adds the command **BOXAREA**: it asks for two corners, draws
 ## Run it
 
 1. Open CadCraft (in the browser at https://getcadcraft.com/use/cadcraft, or in CadCraft Studio).
-2. Type `APPLOAD`, press **Load…** and choose `box-area.lsp`, then close the dialog. (Or drop the file on the drawing.)
+2. Type `APPLOAD`, press **Load a file…** and choose `box-area.lsp`, then close the dialog. (Or drop the file on the drawing.)
 3. Type `BOXAREA`, then give the corners, for example `0,0` and `40,25`.
 
 ## What you should see
@@ -25,4 +25,4 @@ Area: 1000.00
 
 One Ctrl+Z takes the whole routine back.
 
-![BOXAREA in CadCraft 0.16](screenshot.png)
+![BOXAREA in CadCraft 0.17](screenshot.png)

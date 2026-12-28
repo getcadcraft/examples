@@ -1,7 +1,7 @@
 # Rename and recolor an item
 
 app: takeoffcraft
-version: 0.16
+version: 0.17
 status: ready
 license: Apache-2.0
 
@@ -30,4 +30,4 @@ Job total                     $1,969.10  $1,498.90  $3,468.00
 
 The header of the table still shows `Job total $3,468.00`.
 
-![The renamed, recolored item in TakeoffCraft 0.16](screenshot.png)
+![The renamed, recolored item in TakeoffCraft 0.17](screenshot.png)

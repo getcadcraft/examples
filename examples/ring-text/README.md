@@ -1,7 +1,7 @@
 # Ring text
 
 app: cadcraft
-version: 0.16
+version: 0.17
 status: ready
 license: Apache-2.0
 
@@ -12,7 +12,7 @@ A LISP routine that adds the command **RINGTEXT**: it draws a round badge, an ou
 ## Run it
 
 1. Open CadCraft (in the browser at https://getcadcraft.com/use/cadcraft, or in CadCraft Studio).
-2. Type `APPLOAD`, press **Load…** and choose `ring-text.lsp`, then close the dialog. (Or drop the file on the drawing.)
+2. Type `APPLOAD`, press **Load a file…** and choose `ring-text.lsp`, then close the dialog. (Or drop the file on the drawing.)
 3. Type `RINGTEXT`, give the center, for example `0,0`, then the words, for example `CADCRAFT EXAMPLES * CADCRAFT EXAMPLES * `.
 
 The letters are 4 high; change the `4` in the file for another height. A circle takes about 34 letters at that height: more words are squeezed, fewer leave a gap.
@@ -28,4 +28,4 @@ Badge placed.
 
 The number of letters is the number of characters you typed, spaces included.
 
-![RINGTEXT in CadCraft 0.16](screenshot.png)
+![RINGTEXT in CadCraft 0.17](screenshot.png)

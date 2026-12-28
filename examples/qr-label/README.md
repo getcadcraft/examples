@@ -1,7 +1,7 @@
 # QR label
 
 app: cadcraft
-version: 0.16
+version: 0.17
 status: ready
 license: Apache-2.0
 
@@ -12,7 +12,7 @@ A LISP routine that adds the command **QRLABEL**: it asks for a text or a link a
 ## Run it
 
 1. Open CadCraft (in the browser at https://getcadcraft.com/use/cadcraft, or in CadCraft Studio).
-2. Type `APPLOAD`, press **Load…** and choose `qr-label.lsp`, then close the dialog. (Or drop the file on the drawing.)
+2. Type `APPLOAD`, press **Load a file…** and choose `qr-label.lsp`, then close the dialog. (Or drop the file on the drawing.)
 3. Type `QRLABEL`, enter a link such as `getcadcraft.com/examples`, then give the corner, for example `0,0`.
 
 Change the `30` in the file for a bigger or smaller code (the side of the whole square, margin included).
@@ -28,4 +28,4 @@ Code and label placed.
 
 The version and the number of rows depend on the text you type. Test a code with your phone before you rely on it, above all a small one that is burnt or printed small. One Ctrl+Z takes back the label, another the code.
 
-![QRLABEL in CadCraft 0.16](screenshot.png)
+![QRLABEL in CadCraft 0.17](screenshot.png)
